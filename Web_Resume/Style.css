@@ -66,7 +66,7 @@ button {
 .nav {
     display: flex;
     align-items: center;
-    gap: 38px;
+    gap: 28px;
     font-size: 14px
 }
 
@@ -79,6 +79,29 @@ button {
     background: none;
     border: 0;
     color: inherit
+}
+
+.language-switcher {
+    display: flex;
+    padding: 3px;
+    border: 1px solid rgba(240,232,219,.4);
+    border-radius: 999px
+}
+
+.language-switcher button {
+    padding: 6px 8px;
+    border: 0;
+    border-radius: 999px;
+    background: transparent;
+    color: var(--cream);
+    font-size: 11px;
+    cursor: pointer
+}
+
+.language-switcher button.active {
+    background: var(--cream);
+    color: var(--green);
+    font-weight: 700
 }
 
 .button {
